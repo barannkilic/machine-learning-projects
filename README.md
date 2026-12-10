@@ -1,2 +1,18 @@
-# machine-learning-projects
-End-to-end machine learning projects in Python (regression, classification) with scikit-learn.
+# Machine Learning Projects
+
+End-to-end machine learning projects written in Python with scikit-learn.
+Each folder is one project with its own README and code.
+
+## Projects
+
+| Project | Type | Best Score | Techniques |
+|---------|------|-----------|------------|
+| [Medical Insurance Cost](./medical-insurance-regression) | Regression | R² 0.86 | Feature engineering, model comparison, GridSearchCV |
+
+## Tech Stack
+- Python
+- pandas, numpy
+- scikit-learn
+- matplotlib, seaborn
+
+More projects coming soon.
